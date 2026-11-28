@@ -87,6 +87,18 @@ EOF
     add_github_cli_repository
 }
 
+install_tauri_dependencies() {
+    sudo apt update
+    sudo apt install -y \
+        libwebkit2gtk-4.1-dev \
+        build-essential \
+        file \
+        libxdo-dev \
+        libssl-dev \
+        libayatana-appindicator3-dev \
+        librsvg2-dev 
+}
+
 install_apt_packages() {
     sudo apt update
     sudo apt install -y \
@@ -105,6 +117,7 @@ install_apt_packages() {
         fzf \
         github-cli \
     sudo apt install -y --install-recommends winehq-stable
+    install_tauri_dependencies
 }
 
 deb_get_install_script() {
