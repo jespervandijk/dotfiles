@@ -153,6 +153,10 @@ dotnetup_install_script(){
     curl -fsSL https://aka.ms/dotnetup/get-dotnetup.sh
 }
 
+rust_install_script() {
+    curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
+}
+
 install_scripts(){
     pnpm_install_script
     starship_install_script
@@ -163,6 +167,7 @@ install_scripts(){
     opencode_install_script
     just_install_script
     dotnetup_install_script
+    rust_install_script
 }
 
 deb_get_packages() {
