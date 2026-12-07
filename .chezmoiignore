@@ -17,3 +17,7 @@ dot_bashrc
 {{/* Always ignore apps folder */}}
 apps/**
 instructions/**
+
+{{/* Repo-level files that are not dotfiles */}}
+justfile
+README.md

@@ -1,7 +1,17 @@
 Install Packages Script
 
+Install just and clone the dotfiles
+
 ```bash
-    curl -fsSL https://raw.githubusercontent.com/jespervandijk/dotfiles/refs/heads/master/apps/mint/mint.sh | bash
+curl --proto '=https' --tlsv1.2 -sSf https://just.systems/install.sh | bash -s -- --to ~/bin
+export PATH="$HOME/bin:$PATH"
+git clone https://github.com/jespervandijk/dotfiles.git ~/.local/share/chezmoi
+```
+
+Run script (a summary of failed steps is printed at the end)
+
+```bash
+cd ~/.local/share/chezmoi && just linux
 ```
 
 Manual Actions
