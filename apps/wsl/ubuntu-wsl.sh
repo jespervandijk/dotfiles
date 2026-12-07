@@ -113,6 +113,10 @@ rust_install_script() {
     curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
 }
 
+install_claude_code(){
+    curl -fsSL https://claude.ai/install.sh | bash
+}
+
 install_scripts() {
     pnpm_install_script
     starship_install_script
@@ -123,6 +127,7 @@ install_scripts() {
     just_install_script
     dotnetup_install_script
     rust_install_script
+    install_claude_code
 }
 
 pnpm_global_packages() {

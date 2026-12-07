@@ -138,3 +138,6 @@ export PATH="~/.local/share/dotnetup/dotnet:$PATH"
 
 # rust cargo
 export PATH="$HOME/.cargo/bin:$PATH"
+
+# claude code
+export PATH="$HOME/.local/bin:$PATH"
